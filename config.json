@@ -1,0 +1,12 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "copied",
+  "action_type": "node",
+  "upstream": {
+    "repository": "lukka/run-vcpkg",
+    "synced_tag": "v11.6",
+    "synced_commit": "b1a0dd252f06b9e25b3c022a9a03bd7a427fb6a2",
+    "archived": false
+  }
+}
